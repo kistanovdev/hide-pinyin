@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Hide Pinyin",
+  "version": "1.0.0",
+  "description": "Hide inline pinyin in parentheses (tone marks / numbered pinyin).",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_title": "Hide Pinyin"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
